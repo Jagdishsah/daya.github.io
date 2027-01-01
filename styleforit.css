@@ -29,14 +29,6 @@ hr{
     height: 10px;
     background: rgb(33, 188, 62);
 }
-.welcome{color: Gold;
+marquee{color: Gold;
 font-size: 60px;
 }
-
-main {padding: 0 12px;}
-fieldset {min-width: 0;}
-input, textarea {max-width: 100%; box-sizing: border-box;}
-.actions {text-align: center;}
-.actions button {color: rgb(18, 33, 196); background: hotpink; font-size: 15px; border-radius: 15px; padding: 8px 14px; margin: 4px;}
-.welcome {font-size: clamp(32px, 8vw, 60px); margin: 0 0 16px;}
-#demo-note {background: #fff6cf; color: #202020; padding: 10px; border-radius: 10px;}
